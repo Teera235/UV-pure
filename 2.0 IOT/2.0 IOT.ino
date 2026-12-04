@@ -6,10 +6,10 @@
 #include <WiFi.h>
 #include <BlynkSimpleEsp32.h>
 
-char auth[] = "nll1tEz840rKwsUbJ0-SAe-jebSYhAPT";
+char auth[] = "YOUR_BLYNK_AUTH_TOKEN";
 
-char ssid[] = "UFI-714396";
-char pass[] = "12345678";
+char ssid[] = "YOUR_WIFI_SSID";
+char pass[] = "YOUR_WIFI_PASSWORD";
 
 const int lcd_I2C_address = 0x27;
 const int waterLevelPin = 32;
