@@ -8,9 +8,9 @@
 #include <Wire.h>
 #include <LiquidCrystal_I2C.h>
 
-char auth[] = "nll1tEz840rKwsUbJ0-SAe-jebSYhAPT";
-char ssid[] = "Dorm2911 2G";
-char pass[] = "29112911";
+char auth[] = "YOUR_BLYNK_AUTH_TOKEN";
+char ssid[] = "YOUR_WIFI_SSID";
+char pass[] = "YOUR_WIFI_PASSWORD";
 
 #define ONE_WIRE_BUS 2 
 OneWire oneWire(ONE_WIRE_BUS);
